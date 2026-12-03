@@ -8,7 +8,7 @@ import com.qualcomm.robotcore.hardware.DcMotor;
 import org.firstinspires.ftc.robotcore.external.Telemetry;
 @Disabled
 @TeleOp
-public class HelloWorld extends OpMode {
+public class MotorTest extends OpMode {
 
     @Override
     public void init() {
